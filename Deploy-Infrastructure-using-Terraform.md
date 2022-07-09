@@ -34,3 +34,11 @@
 To view the applied configuration utilize the terraform show command to view the resources created and find the IP address for
 your instance.
 * `terraform show`
+
+### Adding or updating the configuration file
+
+1. If you are wanting to add resources to your current configuration file, create the additional data and resource blocks and save the configuration.
+2. Run `terraform plan` to review the proposed changes.
+3. Run `terraform apply` to apply the changes and create the additional resource.
+
+**Note:** You can run a `terraform fmt`to format the lines of code according to the style for better visualization
