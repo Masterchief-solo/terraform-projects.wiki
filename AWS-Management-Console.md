@@ -1,0 +1,1 @@
+Documentation page for creating resources in the AWS Management Console.
