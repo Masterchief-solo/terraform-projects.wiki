@@ -12,6 +12,13 @@
 * export AWS_ACCESS_KEY_ID="<YOUR ACCESS KEY>"
 * export AWS_SECRET_ACCESS_KEY="<YOUR SECRET KEY>"
 
+3. You can also write your access credentials in the provider block of your configuration file
+* `provider "aws" {
+    region = "us-east-1"
+    access_key = " ACCESS KEY HERE"
+    secret_key = " SECRET KEY HERE
+}`
+
 ### Deploy the AWS Infrastructure using Terraform
 1. You can run the `terraform fmt` to format your code according to the styling
 2. Run `terraform init` [initialize the working directory)
