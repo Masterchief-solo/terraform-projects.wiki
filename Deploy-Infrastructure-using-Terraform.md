@@ -25,3 +25,7 @@
 3. Run `terraform plan` [creates a plan for execution and allows you to preview the AWS environment]
 4. Run `terraform apply` [this command applies the configuration]
 * you can also run `terraform apply -auto-approve` to skip the confirmation value
+
+### Note:
+
+* Make sure you are in the correct region in the AWS console. If you have a different region set, you will not see the resources you provisioned in another region.
