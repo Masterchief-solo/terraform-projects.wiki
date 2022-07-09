@@ -21,3 +21,6 @@
 4. Select your Availability zone [eg. us-east-2]
 5. Add your IPv4 CIDR block range
 6. Select **_Create subnet_**
+
+![subnet2](https://user-images.githubusercontent.com/90234449/178109194-156919bc-6860-4378-919d-8e3c8d762cd5.png)
+
