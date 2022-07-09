@@ -16,3 +16,8 @@
 
 ![subnet1](https://user-images.githubusercontent.com/90234449/178108843-7d9699fe-029f-467c-aaea-1cf18f20d7c8.png)
 
+2. Choose your recently created VPC from the dropdown menu.
+3. Give your subnet a name [eg. private-subnet]
+4. Select your Availability zone [eg. us-east-2]
+5. Add your IPv4 CIDR block range
+6. Select **_Create subnet_**
