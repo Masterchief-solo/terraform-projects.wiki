@@ -53,3 +53,23 @@ Note: this is for outbound connectivity
 
 ### Create Route Tables
 
+1. Select Route tables in the navigation menu
+2. There is already a default route table that is created with the VPC. In this instance, we want to create a new route table.
+3. Select Create route table
+4. Give your route table a name
+5. Click Create route table
+6. Next, you need to associate your subnets with these route tables
+
+![route1](https://user-images.githubusercontent.com/90234449/178111114-451a3752-6a5d-474c-a187-372d8839449a.png)
+
+7. Edit Subnet Associations > Select all subnets you want to associate with this route table > Save associations
+8. Add routes by selecting the route table > routes > edit routes
+* For public, select the internet gateway. All resources in the public subnet will go out to the internet gateway.
+* public = IGW
+* private = NAT
+
+![rt2](https://user-images.githubusercontent.com/90234449/178111380-60534bc7-b424-4c58-ac05-decc683fa4fc.png)
+
+
+
+
