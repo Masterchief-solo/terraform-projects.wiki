@@ -4,4 +4,8 @@
 
 ![vpc1](https://user-images.githubusercontent.com/90234449/178108435-d0633f5a-892e-460e-a27b-326cc266e4f5.png)
 
-3. 
+3. Give your VPC a name [eg. terra-vpc]
+4. Set the IPv4 CIDR block to your preferred range [eg. 10.0.0.0/16
+
+![vpc2](https://user-images.githubusercontent.com/90234449/178108565-81cd15c5-f550-4acb-b6c9-b2172128c5b7.png)
+]
