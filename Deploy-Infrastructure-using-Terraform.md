@@ -11,3 +11,10 @@
 2. In Bash (windows), set the following environment variables:
 * export AWS_ACCESS_KEY_ID="<YOUR ACCESS KEY>"
 * export AWS_SECRET_ACCESS_KEY="<YOUR SECRET KEY>"
+
+### Deploy the AWS Infrastructure using Terraform
+1. You can run the `terraform fmt` to format your code according to the styling
+2. Run `terraform init` [initialize the working directory)
+3. Run `terraform plan` [creates a plan for execution and allows you to preview the AWS environment]
+4. Run `terraform apply` [this command applies the configuration]
+* you can also run `terraform apply -auto-approve` to skip the confirmation value
