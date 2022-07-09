@@ -12,3 +12,7 @@
 5. Click create VPC
 
 ### Create Public and Private subnets
+1. In the VPC console, select Subnets from the navigation panel. Select Create Subnet.
+
+![subnet1](https://user-images.githubusercontent.com/90234449/178108843-7d9699fe-029f-467c-aaea-1cf18f20d7c8.png)
+
