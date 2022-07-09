@@ -18,9 +18,38 @@
 
 2. Choose your recently created VPC from the dropdown menu.
 3. Give your subnet a name [eg. private-subnet]
-4. Select your Availability zone [eg. us-east-2]
+4. Select your Availability zone [eg. us-east-2a]
 5. Add your IPv4 CIDR block range
 6. Select **_Create subnet_**
 
 ![subnet2](https://user-images.githubusercontent.com/90234449/178109194-156919bc-6860-4378-919d-8e3c8d762cd5.png)
+
+7. Repeat this process for all public and private subnets required for your infrastructure.
+
+### Deploy an Internet Gateway
+
+1. Select Internet gateways from the Navigation menu
+2. Select Create internet gateway
+
+![ig1](https://user-images.githubusercontent.com/90234449/178109623-a665c2d0-307a-46df-8163-299ddb3b9de8.png)
+
+3. Give your internet gateway a name [eg. my-igw-1]
+4. Select _**Create Internet Gateway**_
+5. Attach the IGW to your VPC by selecting Actions > Attach to VPC > Select your VPC from the dropdown
+
+### Provision a NAT Gateway
+Note: this is for outbound connectivity
+
+1. In the Navigation menu, select NAT gateways
+2. Select **_Create NAT Gateway_**
+
+![nat1](https://user-images.githubusercontent.com/90234449/178109793-eacd0cb1-619a-458d-8557-aaa998b7bbe7.png)
+
+3. Give your NAT gateway a name [eg. my-nat-igw]
+4. Assign a public subnet to your NAT gateway
+5. Choose your connectivity type [eg. public or private]
+6. Allocate elastic IP addresses
+7. Select Create NAT gateway
+
+### Create Route Tables
 
