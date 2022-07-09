@@ -29,3 +29,8 @@
 ### Note:
 
 * Make sure you are in the correct region in the AWS console. If you have a different region set, you will not see the resources you provisioned in another region.
+
+### Show Current State
+To view the applied configuration utilize the terraform show command to view the resources created and find the IP address for
+your instance.
+* `terraform show`
