@@ -1,6 +1,6 @@
 ### Welcome to the terraform_projects wiki!
 
-This is a place for guides and other helpful documentation compiled from various sources which aid in building out Terraform projects.
+This is a place for guides and other helpful documentation compiled from various sources which aid in provisioning Terraform projects.
 
 Official Terraform Docs page - https://www.terraform.io/docs
 
