@@ -19,6 +19,8 @@
     secret_key = " SECRET KEY HERE
 }`
 
+**Note:** It is NOT recommended to hard code credentials into you configuration file.
+
 ### Deploy the AWS Infrastructure using Terraform
 1. You can run the `terraform fmt` to format your code according to the styling
 2. Run `terraform init` [initialize the working directory)
